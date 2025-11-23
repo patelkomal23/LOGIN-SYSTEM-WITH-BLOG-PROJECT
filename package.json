@@ -1,20 +1,21 @@
 {
   "dependencies": {
     "bcrypt": "^6.0.0",
-    "body-parser": "^2.2.0",
     "cookie-parser": "^1.4.7",
+    "dotenv": "^17.2.3",
     "ejs": "^3.1.10",
     "express": "^5.1.0",
     "express-session": "^1.18.2",
-    "mongoose": "^8.20.0",
+    "moment": "^2.30.1",
+    "mongoose": "^8.19.2",
     "multer": "^2.0.2",
     "passport": "^0.7.0",
     "passport-local": "^1.0.0"
   },
   "devDependencies": {
-    "nodemon": "^3.1.11"
+    "nodemon": "^3.1.10"
   },
-  "name": "pr-6-movie",
+  "name": "pr-7-movie-website",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
